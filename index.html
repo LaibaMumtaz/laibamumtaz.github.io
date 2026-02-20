@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAF-IAST | Pak-Austria Fachhochschule</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- PRELOADER -->
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="container flex-row">
+            <div class="top-left">
+                <i class="fas fa-map-marker-alt"></i> Khanpur Road, Haripur, Khyber Pakhtunkhwa
+                <i class="fas fa-envelope" style="margin-left:20px;"></i> info@paf-iast.edu.pk
+                <i class="fas fa-phone-alt" style="margin-left:20px;"></i> 0995-111 723 278
+            </div>
+            <div class="top-right">
+                <a href="https://www.facebook.com/paf.iast" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.linkedin.com/company/paf-iast" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.instagram.com/pafiast/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://paf-iast.edu.pk/admissions/" class="btn-top">Apply Now</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- STICKY HEADER -->
+    <header>
+        <div class="container flex-row">
+            <div class="logo">
+                <a href="#home">
+                    <img src="https://paf-iast.edu.pk/wp-content/uploads/2024/06/PAFIASTLOGOPNGFinal.png" alt="PAF-IAST Logo">
+                </a>
+            </div>
+            <nav class="nav-menu" id="mainNav">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#academics">Academics</a>
+                <a href="#admissions">Admissions</a>
+                <a href="#research">Research</a>
+                <a href="#campus">Campus Life</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SLIDER SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://paf-iast.edu.pk/wp-content/uploads/2025/04/AdmissionOpenBanner.png');">
+                <div class="hero-content" data-aos="fade-up">
+                    <span class="hero-tag">Admissions Open Spring 2026</span>
+                    <h1>PAK-AUSTRIA <span class="highlight">FACHHOCHSCHULE</span></h1>
+                    <p>Institute of Applied Sciences and Technology</p>
+                    <div class="hero-buttons">
+                        <a href="#admissions" class="btn btn-primary">Apply Now <i class="fas fa-arrow-right"></i></a>
+                        <a href="#about" class="btn btn-outline">Explore More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="#ffffff" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,170.7C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- QUICK LINKS / FEATURED CARDS -->
+    <section class="quick-links">
+        <div class="container">
+            <div class="quick-grid">
+                <div class="quick-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="quick-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>70+ PhD Faculty</h3>
+                    <p>World-class educators from Austria, China & Pakistan</p>
+                </div>
+                <div class="quick-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="quick-icon">
+                        <i class="fas fa-globe-asia"></i>
+                    </div>
+                    <h3>132 International Students</h3>
+                    <p>Diverse community from 15+ countries</p>
+                </div>
+                <div class="quick-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="quick-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Research Centers</h3>
+                    <p>SPCAI, Mineral Engineering, Railway Engineering</p>
+                </div>
+                <div class="quick-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="quick-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>Scholarships</h3>
+                    <p>Need-based & merit-based financial aid</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span class="subtitle">Skilling Pakistan</span>
+                <h2>Welcome to <span class="highlight">PAF-IAST</span></h2>
+            </div>
+            <div class="about-content">
+                <div class="about-image" data-aos="fade-right">
+                    <img src="https://paf-iast.edu.pk/wp-content/uploads/2022/08/IMG20220801102301-scaled.jpg" alt="PAF-IAST Campus">
+                    <div class="experience-badge">
+                        <span class="years">7+</span>
+                        <span class="text">Years of Excellence</span>
+                    </div>
+                </div>
+                <div class="about-text" data-aos="fade-left">
+                    <h3>Pakistan's Premier Technical University</h3>
+                    <p>PAF-IAST is a collaborative venture of the Government of Khyber Pakhtunkhwa with Austrian and Chinese universities. Our purpose-built campus offers state-of-the-art labs, smart classrooms, and a green environment to foster innovation and applied research.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>HEC Recognized Degrees</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Industry Partnerships</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>International Exchange Programs</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Modern Campus Facilities</span>
+                        </div>
+                    </div>
+                    
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-count="74">0</span>
+                            <span class="stat-label">PhD Faculty</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="4206">0</span>
+                            <span class="stat-label">Students</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="484">0</span>
+                            <span class="stat-label">Alumni</span>
+                        </div>
+                    </div>
+                    
+                    <a href="#" class="btn btn-primary">Discover More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACADEMICS SECTION -->
+    <section id="academics" class="academics">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span class="subtitle">Our Programs</span>
+                <h2>Academic <span class="highlight">Excellence</span></h2>
+            </div>
+            
+            <div class="faculty-tabs">
+                <div class="tab-buttons" data-aos="fade-up">
+                    <button class="tab-btn active" data-tab="fcaad">FCAAD</button>
+                    <button class="tab-btn" data-tab="fest">FEST</button>
+                    <button class="tab-btn" data-tab="fls">FLS</button>
+                    <button class="tab-btn" data-tab="fms">FMS²</button>
+                </div>
+                
+                <div class="tab-content active" id="fcaad" data-aos="fade-up">
+                    <h4>Faculty of Computing, Art, Architecture & Design</h4>
+                    <div class="program-grid">
+                        <div class="program-card">BS Computer Science</div>
+                        <div class="program-card">BS Artificial Intelligence</div>
+                        <div class="program-card">BS Software Engineering</div>
+                        <div class="program-card">BS Architecture</div>
+                        <div class="program-card">BS Graphic Design</div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="fest">
+                    <h4>Faculty of Engineering, Sciences & Technology</h4>
+                    <div class="program-grid">
+                        <div class="program-card">BS Civil Engineering</div>
+                        <div class="program-card">BS Electrical Engineering</div>
+                        <div class="program-card">BS Mechanical Engineering</div>
+                        <div class="program-card">BS Mineral Engineering</div>
+                        <div class="program-card">BS Mathematics</div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="fls">
+                    <h4>Faculty of Life Sciences</h4>
+                    <div class="program-grid">
+                        <div class="program-card">BS Biotechnology</div>
+                        <div class="program-card">BS Microbiology</div>
+                        <div class="program-card">BS Food Science & Technology</div>
+                        <div class="program-card">BS Environmental Science</div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="fms">
+                    <h4>Faculty of Management & Social Sciences</h4>
+                    <div class="program-grid">
+                        <div class="program-card">BS Business Administration</div>
+                        <div class="program-card">BS Economics</div>
+                        <div class="program-card">BS Psychology</div>
+                        <div class="program-card">BS Sociology</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: 40px;">
+                <a href="#" class="btn btn-secondary">View All Programs <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADMISSIONS SECTION -->
+    <section id="admissions" class="admissions">
+        <div class="container">
+            <div class="admissions-wrapper" data-aos="zoom-in">
+                <div class="admissions-content">
+                    <span class="badge">Limited Seats Available</span>
+                    <h2>Admissions Open <span class="highlight">Spring 2026</span></h2>
+                    <p>Undergraduate · Graduate · PhD Programs</p>
+                    
+                    <div class="admission-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-calendar-check"></i>
+                            <span>Last Date: March 15, 2026</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-trophy"></i>
+                            <span>Merit Scholarships Available</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-university"></i>
+                            <span>Entry Test: March 20, 2026</span>
+                        </div>
+                    </div>
+                    
+                    <div class="admission-buttons">
+                        <a href="#" class="btn btn-primary btn-large">Apply Online <i class="fas fa-external-link-alt"></i></a>
+                        <a href="#" class="btn btn-outline-light">Download Prospectus <i class="fas fa-download"></i></a>
+                    </div>
+                </div>
+                <div class="admissions-image">
+                    <img src="https://paf-iast.edu.pk/wp-content/uploads/2024/02/AdmissionClosImageSample.png" alt="Admissions">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESEARCH CENTERS -->
+    <section id="research" class="research">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span class="subtitle">Innovation Hub</span>
+                <h2>Research <span class="highlight">Centers</span></h2>
+            </div>
+            
+            <div class="research-grid">
+                <div class="research-card" data-aos="flip-left" data-aos-delay="100">
+                    <div class="research-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Sino-Pak Center for AI</h3>
+                    <p>Cutting-edge research in artificial intelligence and machine learning</p>
+                    <a href="#" class="read-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="research-card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="research-icon">
+                        <i class="fas fa-train"></i>
+                    </div>
+                    <h3>Railway Engineering</h3>
+                    <p>Center of Excellence in Transportation & Railway Engineering</p>
+                    <a href="#" class="read-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="research-card" data-aos="flip-left" data-aos-delay="300">
+                    <div class="research-icon">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <h3>Mineral Engineering</h3>
+                    <p>Advanced research in mineral processing and resource engineering</p>
+                    <a href="#" class="read-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="research-card" data-aos="flip-left" data-aos-delay="400">
+                    <div class="research-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>Agriculture & Food</h3>
+                    <p>Innovations in agricultural technologies and food science</p>
+                    <a href="#" class="read-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CAMPUS LIFE -->
+    <section id="campus" class="campus">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span class="subtitle">Student Experience</span>
+                <h2>Campus <span class="highlight">Life</span></h2>
+            </div>
+            
+            <div class="campus-grid">
+                <div class="campus-item large" data-aos="fade-right">
+                    <img src="https://paf-iast.edu.pk/wp-content/uploads/2025/04/universitylife2025.png" alt="Campus Life">
+                    <div class="campus-overlay">
+                        <h3>Modern Classrooms</h3>
+                    </div>
+                </div>
+                <div class="campus-item" data-aos="fade-up">
+                    <img src="https://paf-iast.edu.pk/wp-content/uploads/2025/04/departments2025-1.png" alt="Departments">
+                    <div class="campus-overlay">
+                        <h3>Labs & Workshops</h3>
+                    </div>
+                </div>
+                <div class="campus-item" data-aos="fade-left">
+                    <img src="https://paf-iast.edu.pk/wp-content/uploads/2025/04/Graduation2025.png" alt="Graduation">
+                    <div class="campus-overlay">
+                        <h3>Graduation Ceremony</h3>
+                    </div>
+                </div>
+                <div class="campus-item" data-aos="fade-right">
+                    <img src="https://paf-iast.edu.pk/wp-content/uploads/2025/04/research2025.png" alt="Research">
+                    <div class="campus-overlay">
+                        <h3>Research Facilities</h3>
+                    </div>
+                </div>
+                <div class="campus-item" data-aos="fade-left">
+                    <img src="https://paf-iast.edu.pk/wp-content/uploads/2023/08/DroneViewImage-scaled.jpg" alt="Drone View">
+                    <div class="campus-overlay">
+                        <h3>Green Campus</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERNATIONAL PARTNERS -->
+    <section class="partners">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span class="subtitle">Global Network</span>
+                <h2>International <span class="highlight">Partners</span></h2>
+            </div>
+            
+            <div class="partners-slider" data-aos="fade-up">
+                <div class="partner-item">
+                    <img src="https://paf-iast.edu.pk/wp-content/uploads/2021/03/ic1.png" alt="FH Joanneum">
+                </div>
+                <div class="partner-item">
+                    <img src="https://paf-iast.edu.pk/wp-content/uploads/2021/03/ic2.png" alt="JKU">
+                </div>
+                <div class="partner-item">
+                    <img src="https://paf-iast.edu.pk/wp-content/uploads/2021/03/ic5.png" alt="USTB">
+                </div>
+                <div class="partner-item">
+                    <img src="https://paf-iast.edu.pk/wp-content/uploads/2021/03/ic9.png" alt="SIAT">
+                </div>
+                <div class="partner-item">
+                    <img src="https://paf-iast.edu.pk/wp-content/uploads/2021/03/ic10.png" alt="UJS">
+                </div>
+                <div class="partner-item">
+                    <img src="https://paf-iast.edu.pk/wp-content/uploads/2025/04/THWS-LOGO.png" alt="THWS">
+                </div>
+                <div class="partner-item">
+                    <img src="https://paf-iast.edu.pk/wp-content/uploads/2021/03/ic6.png" alt="NJTU">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWS & UPDATES -->
+    <section class="news">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span class="subtitle">Latest Updates</span>
+                <h2>News & <span class="highlight">Events</span></h2>
+            </div>
+            
+            <div class="news-grid">
+                <div class="news-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="news-image">
+                        <img src="https://paf-iast.edu.pk/wp-content/uploads/2026/02/632163276_122269495502245043_1500849712514253615_n-900x500.jpg" alt="News">
+                        <div class="news-date">
+                            <span class="day">12</span>
+                            <span class="month">Feb</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <h4>High-Level Delegation from Chad</h4>
+                        <p>Delegation explores academic collaborations with PAF-IAST</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="news-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="news-image">
+                        <img src="https://paf-iast.edu.pk/wp-content/uploads/2026/02/624842741_1356161436547050_7257042969380334676_n-900x500.jpg" alt="News">
+                        <div class="news-date">
+                            <span class="day">07</span>
+                            <span class="month">Feb</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <h4>Bilingual Declamation Contest</h4>
+                        <p>Students shine at national level competition</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="news-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="news-image">
+                        <img src="https://paf-iast.edu.pk/wp-content/uploads/2026/01/621639070_1480683064068014_4481231451207001255_n.jpg" alt="News">
+                        <div class="news-date">
+                            <span class="day">02</span>
+                            <span class="month">Feb</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <h4>PM Youth Laptop Distribution</h4>
+                        <p>Ceremony held at B-2 Multipurpose Hall</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+<section id="contact" class="contact">
+    <div class="container">
+        <div class="section-title" data-aos="fade-up">
+            <span class="subtitle">Get In Touch</span>
+            <h2>Contact <span class="highlight">Us</span></h2>
+        </div>
+        
+        <div class="contact-wrapper">
+            <div class="contact-info" data-aos="fade-right">
+                <div class="info-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Visit Us</h4>
+                    <p>Khanpur Road, Mang Haripur<br>Khyber Pakhtunkhwa, Pakistan</p>
+                </div>
+                
+                <div class="info-card">
+                    <i class="fas fa-phone-alt"></i>
+                    <h4>Call Us</h4>
+                    <p>0995-111 723 278<br>+92-995-645117 (Fax)</p>
+                </div>
+                
+                <div class="info-card">
+                    <i class="fas fa-envelope"></i>
+                    <h4>Email Us</h4>
+                    <p>info@paf-iast.edu.pk<br>admissions@paf-iast.edu.pk</p>
+                </div>
+                
+                <div class="info-card">
+                    <i class="fas fa-clock"></i>
+                    <h4>Office Hours</h4>
+                    <p>Monday-Friday: 9:00 AM - 5:00 PM<br>Saturday: 9:00 AM - 1:00 PM</p>
+                </div>
+            </div>
+            
+            <div class="contact-form" data-aos="fade-left">
+                <h3>Send us a Message</h3>
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Full Name *">
+                            <div class="error-message" id="nameError">Name is required</div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Email Address *">
+                            <div class="error-message" id="emailError">Valid email is required</div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="text" id="subject" placeholder="Subject">
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea id="message" rows="6" placeholder="Your Message *"></textarea>
+                        <div class="error-message" id="messageError">Message cannot be empty</div>
+                    </div>
+                    
+                    <!-- reCAPTCHA removed for now -->
+                    
+                    <button type="submit" class="btn btn-primary btn-large" id="submitBtn">
+                        <span class="btn-text">Send Message</span>
+                        <span class="btn-loader" style="display: none;"><i class="fas fa-spinner fa-spin"></i></span>
+                    </button>
+                </form>
+                <div class="form-status" id="formStatus"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- MAP SECTION -->
+    <section class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3319.847563428532!2d72.9932!3d33.9985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfbf3a9c3f3b3d%3A0x5a5a5a5a5a5a5a5a!2sPak-Austria%20Fachhochschule%3A%20Institute%20of%20Applied%20Sciences%20and%20Technology!5e0!3m2!1sen!2s!4v1623456789012!5m2!1sen!2s" allowfullscreen="" loading="lazy"></iframe>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-about" data-aos="fade-up">
+                    <img src="https://paf-iast.edu.pk/wp-content/uploads/2024/06/PAFIASTLOGOPNGFinal.png" alt="PAF-IAST" class="footer-logo">
+                    <p>Skilling Pakistan through quality technical education and research collaboration with Austrian and Chinese universities.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/paf.iast" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.linkedin.com/company/paf-iast" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.instagram.com/pafiast/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com/pafiast" target="_blank"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links" data-aos="fade-up" data-aos-delay="100">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#academics">Academics</a></li>
+                        <li><a href="#admissions">Admissions</a></li>
+                        <li><a href="#research">Research</a></li>
+                        <li><a href="#campus">Campus Life</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links" data-aos="fade-up" data-aos-delay="200">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Student Portal</a></li>
+                        <li><a href="#">Faculty Portal</a></li>
+                        <li><a href="#">Library</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Downloads</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter" data-aos="fade-up" data-aos-delay="300">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe to our newsletter for latest news and events.</p>
+                    <form id="newsletterForm">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Pak-Austria Fachhochschule. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- EmailJS Library -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <!-- AOS Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Google reCAPTCHA -->
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
